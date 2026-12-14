@@ -20,5 +20,6 @@ public class InvertedPyramidNoPattern{
         }
         System.out.println();
       }
+      sc.close();
     }
 } 

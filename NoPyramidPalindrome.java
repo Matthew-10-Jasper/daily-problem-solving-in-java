@@ -21,5 +21,6 @@ public class NoPyramidPalindrome {
         }
         System.out.println();
       }
+      sc.close();
     }
 }

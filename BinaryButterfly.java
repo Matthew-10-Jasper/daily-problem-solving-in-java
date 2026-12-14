@@ -21,6 +21,7 @@ public class BinaryButterfly {
         printBinary(i);
         System.out.println();
       }
+      sc.close();
     }
 
     private static void printBinary(int length) {

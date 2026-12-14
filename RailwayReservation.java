@@ -34,6 +34,7 @@ public class RailwayReservation {
                 print();
             } else break;
         }
+        sc.close();
     }
 
     static void book(String name, int age, char g, String pref) {
